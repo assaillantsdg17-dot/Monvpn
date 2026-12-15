@@ -1,3 +1,3 @@
 FROM ghcr.io/xtls/xray-core:latest
-COPY config.json /etc/xray/config.json
+COPY Config.json /etc/xray/config.json
 CMD ["run", "-c", "/etc/xray/config.json"]
